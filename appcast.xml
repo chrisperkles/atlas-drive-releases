@@ -3,6 +3,15 @@
   <channel>
     <title>Atlas Drive</title>
     <item>
+      <title>0.2.4</title>
+      <pubDate>Tue, 08 Dec 2026 12:20:30 GMT</pubDate>
+      <sparkle:version>38</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Atlas Drive now checks for changes every few seconds instead of keeping a connection open all the time. Uses far less server capacity; changes from teammates still show up in Finder within seconds.</li></ul>]]></description>
+      <enclosure url="https://github.com/chrisperkles/atlas-drive-releases/releases/download/v0.2.4/AtlasDrive-0.2.4.dmg" sparkle:edSignature="j3fTVv8sQFu5KXQcP6bwY1BY+rGym69JrY4xOir1zMuvdTpj1WJZWTuAIaBCQ4V8P6nAYgUmBcR3ZpN8AKlBDA==" length="4163540" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>0.2.3</title>
       <pubDate>Mon, 16 Nov 2026 10:15:42 GMT</pubDate>
       <sparkle:version>35</sparkle:version>
